@@ -26,7 +26,12 @@ $ forge build
 ```shell
 $ forge test
 ```
-
+1. Write deploy scripts
+    - Note, these will not work on zkSync
+2. Write tests
+    1. Local Chain
+    2. Forked testnet
+    3. Forked mainnet
 ### Format
 
 ```shell
